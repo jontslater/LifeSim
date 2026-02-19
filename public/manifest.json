@@ -1,0 +1,9 @@
+{
+  "name": "Life Unbound",
+  "short_name": "Life Unbound",
+  "description": "Your choices shape your life. Anything is possible.",
+  "theme_color": "#0f0f12",
+  "background_color": "#0f0f12",
+  "display": "standalone",
+  "start_url": "/"
+}

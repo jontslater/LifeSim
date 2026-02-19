@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Env and secrets - never commit API keys
+.env
+.env.local
+.env.*.local
+
+# Build
+dist/
+build/
+
+# Persisted game data
+data/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editor
+.vscode/
+.idea/
+.history/
+
+# OS
+.DS_Store
+Thumbs.db
